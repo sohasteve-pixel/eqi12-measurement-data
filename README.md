@@ -157,6 +157,15 @@ averaged; the observer overhead caveat is preserved. Field dictionary, citation,
 and eight traps are in [`dataset/idle-background-samples.md`](dataset/idle-background-samples.md).
 CC BY 4.0, append-only.
 
+**[`dataset/EQi12_web_stack_benchmark_runs.csv`](dataset/EQi12_web_stack_benchmark_runs.csv)**
+captures one 2026-07-13 session of `nginx:alpine` / `postgres:17-alpine` / `redis:8-alpine` on the
+tested EQi12: isolated HTTP (6155–10630 RPS), pgbench (3323–4385 TPS) and redis-benchmark
+(146k–167k RPS), plus a three-way mixed run (nginx 7805 RPS avg, pgbench 2083 TPS, host CPU
+63.42%). Rows are partitioned by `test_group`; two early synchronous-harness HTTP rows are kept
+but marked `excluded` (test-side thread starvation). Field dictionary, citation, A/B/C boundary
+and eight traps are in [`dataset/web-stack-benchmark.md`](dataset/web-stack-benchmark.md).
+CC BY 4.0, append-only.
+
 ## Quick facts (with the raw logs to back them up)
 
 - **~12 W idle at the wall** with nginx + PostgreSQL 17 + Redis 8 + Jellyfin all running (`power/`).
