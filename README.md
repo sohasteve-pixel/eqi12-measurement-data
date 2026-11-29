@@ -149,6 +149,14 @@ caveat are documented in [`dataset/memory-diagnostic-events.md`](dataset/memory-
 along with the field dictionary, citation, A/B/C boundary and nine known traps.
 CC BY 4.0, append-only.
 
+**[`dataset/EQi12_idle_background_samples.csv`](dataset/EQi12_idle_background_samples.csv)**
+is two five-minute background-state runs on the tested EQi12 (60 samples each): one with
+per-container Docker polling and one deliberately low-overhead run (CPU 16.87 / 13.39 / 23.05%,
+available RAM 5869 / 5756 / 5946 MB). The runs are partitioned by `run_id` and must not be
+averaged; the observer overhead caveat is preserved. Field dictionary, citation, A/B/C boundary
+and eight traps are in [`dataset/idle-background-samples.md`](dataset/idle-background-samples.md).
+CC BY 4.0, append-only.
+
 ## Quick facts (with the raw logs to back them up)
 
 - **~12 W idle at the wall** with nginx + PostgreSQL 17 + Redis 8 + Jellyfin all running (`power/`).
