@@ -166,6 +166,14 @@ but marked `excluded` (test-side thread starvation). Field dictionary, citation,
 and eight traps are in [`dataset/web-stack-benchmark.md`](dataset/web-stack-benchmark.md).
 CC BY 4.0, append-only.
 
+**[`dataset/EQi12_qsv_60s_transcode_samples.csv`](dataset/EQi12_qsv_60s_transcode_samples.csv)**
+is the verbatim 31-row telemetry series from one 60-second QSV 4K60→1080p60 transcode on the
+tested EQi12 (~2 s cadence, CPU / video decode / video encode percentages). The trailing 0/0/0
+sample at 60.56 s is retained but flagged `excluded`: the source averages include it, while a
+steady-state recomputation over the other 30 rows gives 23.27% CPU / 57.39% decode. Field
+dictionary, quoted source summary, citation, A/B/C boundary and eight traps are in
+[`dataset/qsv-60s-transcode-samples.md`](dataset/qsv-60s-transcode-samples.md). CC BY 4.0, append-only.
+
 ## Quick facts (with the raw logs to back them up)
 
 - **~12 W idle at the wall** with nginx + PostgreSQL 17 + Redis 8 + Jellyfin all running (`power/`).
