@@ -174,6 +174,15 @@ steady-state recomputation over the other 30 rows gives 23.27% CPU / 57.39% deco
 dictionary, quoted source summary, citation, A/B/C boundary and eight traps are in
 [`dataset/qsv-60s-transcode-samples.md`](dataset/qsv-60s-transcode-samples.md). CC BY 4.0, append-only.
 
+**[`dataset/EQi12_slowport_segment_samples.csv`](dataset/EQi12_slowport_segment_samples.csv)**
+is the verbatim 48-row per-segment series from three 4 GiB write+readback rounds on the tested
+EQi12's rear-left USB-A port with one EAGET 1TB SSD: 8 progress checkpoints per write and read
+phase, 3 rounds, each line copied from `storage/EQi12_USB_SlowPort_3Rounds_Raw.log`. Round means
+(39.35–39.75 MiB/s write, 40.95–43.12 read, 3/3 SHA256 match) stay in the summary CSV; this
+finer-grained file is for progress-shape questions, not a new speed result. Field dictionary,
+quoted round summary, citation, A/B/C boundary and eight traps are in
+[`dataset/slowport-segment-samples.md`](dataset/slowport-segment-samples.md). CC BY 4.0, append-only.
+
 ## Quick facts (with the raw logs to back them up)
 
 - **~12 W idle at the wall** with nginx + PostgreSQL 17 + Redis 8 + Jellyfin all running (`power/`).
