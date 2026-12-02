@@ -183,6 +183,14 @@ finer-grained file is for progress-shape questions, not a new speed result. Fiel
 quoted round summary, citation, A/B/C boundary and eight traps are in
 [`dataset/slowport-segment-samples.md`](dataset/slowport-segment-samples.md). CC BY 4.0, append-only.
 
+**[`dataset/EQi12_audio_bluetooth_functional_checks.csv`](dataset/EQi12_audio_bluetooth_functional_checks.csv)**
+is the verbatim 12-row pass/fail transcript from the 2026-07-12 local audio session: 3.5 mm
+Realtek endpoints, 660/880 Hz channel checks, headset microphone record/playback, and the
+same checks on one OPPO Enco R2 over Bluetooth. Four rows rest on explicitly user-confirmed
+listening; no audio-quality number was captured. Field dictionary, evidence types, citation,
+A/B/C boundary and eight traps are in
+[`dataset/audio-bluetooth-functional-checks.md`](dataset/audio-bluetooth-functional-checks.md). CC BY 4.0, append-only.
+
 ## Quick facts (with the raw logs to back them up)
 
 - **~12 W idle at the wall** with nginx + PostgreSQL 17 + Redis 8 + Jellyfin all running (`power/`).
