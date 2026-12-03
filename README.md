@@ -191,6 +191,15 @@ listening; no audio-quality number was captured. Field dictionary, evidence type
 A/B/C boundary and eight traps are in
 [`dataset/audio-bluetooth-functional-checks.md`](dataset/audio-bluetooth-functional-checks.md). CC BY 4.0, append-only.
 
+**[`dataset/EQi12_container_recovery_drill.csv`](dataset/EQi12_container_recovery_drill.csv)**
+is the verbatim 47-row transcription of the 2026-07-13 three-container restart / backup /
+restore drill: nginx / PostgreSQL / Redis ready in 0.66 / 0.833 / 2.042 s, pg_dump + temporary
+DB restore, nginx config export, and post-test cleanup counts all PASS. It keeps the first
+Redis restore `False` next to the corrected binary-safe PASS — the failure was a newline byte
+added by a PowerShell text pipeline, not data loss — plus the raw `HEALTH=starting` capture
+before the later all-healthy export. Field dictionary, citation, A/B/C boundary and nine traps
+are in [`dataset/container-recovery-drill.md`](dataset/container-recovery-drill.md). CC BY 4.0, append-only.
+
 ## Quick facts (with the raw logs to back them up)
 
 - **~12 W idle at the wall** with nginx + PostgreSQL 17 + Redis 8 + Jellyfin all running (`power/`).
