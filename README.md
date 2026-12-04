@@ -200,6 +200,15 @@ added by a PowerShell text pipeline, not data loss — plus the raw `HEALTH=star
 before the later all-healthy export. Field dictionary, citation, A/B/C boundary and nine traps
 are in [`dataset/container-recovery-drill.md`](dataset/container-recovery-drill.md). CC BY 4.0, append-only.
 
+**[`dataset/EQi12_wsl2_ubuntu_baseline_snapshot.csv`](dataset/EQi12_wsl2_ubuntu_baseline_snapshot.csv)**
+is the verbatim 212-row field-by-field snapshot of one Ubuntu 26.04 LTS-on-WSL2 baseline
+capture: kernel `6.18.33.2-microsoft-standard-WSL2`, the full i3-1215U `lscpu` flag string
+and per-vulnerability states, guest RAM of 7.6 GiB (not the host's 16 GB), 23 `df -h` mounts
+including the 1007 G root on `/dev/sdf`, the 172.26.180.20/20 NAT interface and the `/dev/dxg`
+GPU bridge. It is a configuration snapshot, not a benchmark. Field dictionary, citation,
+A/B/C boundary and nine traps are in
+[`dataset/wsl2-ubuntu-baseline.md`](dataset/wsl2-ubuntu-baseline.md). CC BY 4.0, append-only.
+
 ## Quick facts (with the raw logs to back them up)
 
 - **~12 W idle at the wall** with nginx + PostgreSQL 17 + Redis 8 + Jellyfin all running (`power/`).
