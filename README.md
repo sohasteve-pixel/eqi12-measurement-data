@@ -209,6 +209,15 @@ GPU bridge. It is a configuration snapshot, not a benchmark. Field dictionary, c
 A/B/C boundary and nine traps are in
 [`dataset/wsl2-ubuntu-baseline.md`](dataset/wsl2-ubuntu-baseline.md). CC BY 4.0, append-only.
 
+**[`dataset/EQi12_wifi_bidirectional_runs.csv`](dataset/EQi12_wifi_bidirectional_runs.csv)**
+is the verbatim four-row transcription of the 2026-07-12 pure-Wi-Fi 6 bidirectional 4 GiB TCP
+test on the AX200 (5 GHz / ch 44 / 802.11ax): valid round 618.37 Mbps up / 870.18 Mbps down
+with both Ethernet ports disconnected. The faster 879.35 / 904.32 Mbps round is retained but
+`excluded` — its Ethernet cable insertion timing was ambiguous — and the 2402 Mbps link rate
+is labelled as a PHY rate, not throughput. Field dictionary, citation, A/B/C boundary and
+eight traps are in [`dataset/wifi-bidirectional-runs.md`](dataset/wifi-bidirectional-runs.md).
+CC BY 4.0, append-only.
+
 ## Quick facts (with the raw logs to back them up)
 
 - **~12 W idle at the wall** with nginx + PostgreSQL 17 + Redis 8 + Jellyfin all running (`power/`).
