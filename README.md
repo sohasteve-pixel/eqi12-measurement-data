@@ -226,6 +226,14 @@ the two test groups are partitioned and never averaged. Field dictionary, BibTeX
 boundary and eight traps are in
 [`dataset/docker-autostart-cycles.md`](dataset/docker-autostart-cycles.md). CC BY 4.0, append-only.
 
+**[`dataset/EQi12_jellyfin_qsv_5min_progress.csv`](dataset/EQi12_jellyfin_qsv_5min_progress.csv)**
+is a 244-row verbatim transcription of a full five-minute Jellyfin QSV transcode: 221 FFmpeg
+`frame=` progress lines (18000 frames, 4K60→1080p60 `h264_qsv`, final `speed=2.64x`) plus 23
+client `Elapsed=… Bytes=…` transfer lines. Despite "POWER" in the source filenames, these logs
+contain **no wattmeter samples** — this is the progress/throughput layer, not a power figure.
+Field dictionary, citation, A/B/C boundary and six traps are in
+[`dataset/jellyfin-qsv-5min-progress.md`](dataset/jellyfin-qsv-5min-progress.md). CC BY 4.0, append-only.
+
 ## Quick facts (with the raw logs to back them up)
 
 - **~12 W idle at the wall** with nginx + PostgreSQL 17 + Redis 8 + Jellyfin all running (`power/`).
