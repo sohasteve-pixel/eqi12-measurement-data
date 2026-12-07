@@ -218,6 +218,14 @@ is labelled as a PHY rate, not throughput. Field dictionary, citation, A/B/C bou
 eight traps are in [`dataset/wifi-bidirectional-runs.md`](dataset/wifi-bidirectional-runs.md).
 CC BY 4.0, append-only.
 
+**[`dataset/EQi12_docker_autostart_cycles.csv`](dataset/EQi12_docker_autostart_cycles.csv)**
+is a four-cycle verbatim transcription of the 2026-07-12 Windows Docker auto-start
+verifications: boot-to-check spans 42.74–406.95 s on the same host, and the Jellyfin field
+is blank in three cycles but `Healthy` in the official one-reboot check. Blank is kept blank;
+the two test groups are partitioned and never averaged. Field dictionary, BibTeX, A/B/C
+boundary and eight traps are in
+[`dataset/docker-autostart-cycles.md`](dataset/docker-autostart-cycles.md). CC BY 4.0, append-only.
+
 ## Quick facts (with the raw logs to back them up)
 
 - **~12 W idle at the wall** with nginx + PostgreSQL 17 + Redis 8 + Jellyfin all running (`power/`).
