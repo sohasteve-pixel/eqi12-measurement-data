@@ -234,6 +234,15 @@ contain **no wattmeter samples** — this is the progress/throughput layer, not 
 Field dictionary, citation, A/B/C boundary and six traps are in
 [`dataset/jellyfin-qsv-5min-progress.md`](dataset/jellyfin-qsv-5min-progress.md). CC BY 4.0, append-only.
 
+**[`dataset/EQi12_event_summary_24h_alerts.csv`](dataset/EQi12_event_summary_24h_alerts.csv)**
+is a 38-row verbatim transcription of one Windows 24-hour event summary: 4 system
+warning/error/critical events and 28 application events — of which 27 are `WSL` ID-0 entries
+with blank level and blank message, leaving exactly one text-bearing application warning
+(Perflib 1008, BITS performance DLL). Summary counts and provider/id table rows are kept as
+`record_type=summary` partitions; blank fields stay blank. Field dictionary, citation, A/B/C
+boundary and eight traps are in
+[`dataset/event-summary-24h-alerts.md`](dataset/event-summary-24h-alerts.md). CC BY 4.0, append-only.
+
 ## Quick facts (with the raw logs to back them up)
 
 - **~12 W idle at the wall** with nginx + PostgreSQL 17 + Redis 8 + Jellyfin all running (`power/`).
