@@ -243,6 +243,14 @@ with blank level and blank message, leaving exactly one text-bearing application
 boundary and eight traps are in
 [`dataset/event-summary-24h-alerts.md`](dataset/event-summary-24h-alerts.md). CC BY 4.0, append-only.
 
+**[`dataset/EQi12_nvme_smart_baseline.csv`](dataset/EQi12_nvme_smart_baseline.csv)**
+is a 28-row field-by-field transcription of one read-only `smartctl 7.5` query on the EQi12's
+stock WD PC SN540: instantaneous fields (`Temperature: 38 C`, `Critical Warning: 0x00`) sit beside
+the cumulative counters that are easy to miss (`Warning/Critical Composite Temperature Time: 0`).
+`Unsafe Shutdowns: 2` is retained and the serial number stays blank per the source note; no
+self-test was run. Field dictionary, BibTeX, A/B/C boundary and eight traps are in
+[`dataset/nvme-smart-baseline.md`](dataset/nvme-smart-baseline.md). CC BY 4.0, append-only.
+
 ## Quick facts (with the raw logs to back them up)
 
 - **~12 W idle at the wall** with nginx + PostgreSQL 17 + Redis 8 + Jellyfin all running (`power/`).
