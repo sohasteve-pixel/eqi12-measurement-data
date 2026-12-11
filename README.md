@@ -260,6 +260,16 @@ separate Windows-native QSV datasets. Field dictionary, BibTeX, A/B/C boundary a
 are in [`dataset/software-transcode-baseline.md`](dataset/software-transcode-baseline.md).
 CC BY 4.0, append-only.
 
+**[`dataset/EQi12_usbc_port_verification.csv`](dataset/EQi12_usbc_port_verification.csv)**
+is a 27-row verbatim transcription of two independent 2026-07-12 tests of the EQi12's USB-C
+port, kept in `test_group` partitions that must never be averaged: **POWER_OUTPUT** is a
+POWER-Z KM003C no-load snapshot (~5 V / 0.04 A / 0.2 W, meter showed `DCP`, no protocol spoofing —
+explicitly *not* proof of max output or PD capability), and **DATA_THROUGHPUT** is the same SSD
+behind a C-to-A adapter (4 GiB read 539.1 MiB/s with matching SHA256, but 39.23 MiB/s write,
+vs a 288.97 MiB/s front-USB-A 1 GiB control — the adapter path's one-way write anomaly, not the
+native port ceiling). Field dictionary, citation, A/B/C boundary and nine traps are in
+[`dataset/usbc-port-verification.md`](dataset/usbc-port-verification.md). CC BY 4.0, append-only.
+
 ## Quick facts (with the raw logs to back them up)
 
 - **~12 W idle at the wall** with nginx + PostgreSQL 17 + Redis 8 + Jellyfin all running (`power/`).
