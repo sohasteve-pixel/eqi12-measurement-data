@@ -251,6 +251,15 @@ the cumulative counters that are easy to miss (`Warning/Critical Composite Tempe
 self-test was run. Field dictionary, BibTeX, A/B/C boundary and eight traps are in
 [`dataset/nvme-smart-baseline.md`](dataset/nvme-smart-baseline.md). CC BY 4.0, append-only.
 
+**[`dataset/EQi12_software_transcode_baseline.csv`](dataset/EQi12_software_transcode_baseline.csv)**
+is a 9-row verbatim transcription of FFmpeg progress samples from a Jellyfin-in-Docker
+4K60→1080p H.264 transcode on the EQi12 (`speed=` 0.964x → 2.25x, encoder `libx264 veryfast`).
+The hard boundary: Docker containers on this host expose neither `/dev/dri` nor `/dev/dxg`,
+so this is a **software-transcode baseline only — not a QSV result** and not comparable with the
+separate Windows-native QSV datasets. Field dictionary, BibTeX, A/B/C boundary and eight traps
+are in [`dataset/software-transcode-baseline.md`](dataset/software-transcode-baseline.md).
+CC BY 4.0, append-only.
+
 ## Quick facts (with the raw logs to back them up)
 
 - **~12 W idle at the wall** with nginx + PostgreSQL 17 + Redis 8 + Jellyfin all running (`power/`).
