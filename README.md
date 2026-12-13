@@ -282,6 +282,18 @@ sync events — **not** CPU/GPU utilization (that is the separate `qsv-concurren
 not a throughput or playback test. Field dictionary, citation and eight traps are in
 [`dataset/qsv-concurrent-frame-progress.md`](dataset/qsv-concurrent-frame-progress.md). CC BY 4.0, append-only.
 
+**[`dataset/EQi12_overnight_healthcheck_samples.csv`](dataset/EQi12_overnight_healthcheck_samples.csv)**
+is the verbatim 150-sample watchdog transcript from the 2026-07-11 overnight Docker run: every
+five minutes an HTTP 200, three healthy containers, three running, zero restarts and an empty
+error field. It is a third artifact alongside the resource-counter samples of the same run —
+the monitor's own verdict, not a second copy of the CPU/memory data. Published next to the event
+summary that reports 4 system and 28 application events in the same period, because "150/150
+green" is a liveness signal, not "zero incidents." Field dictionary, citation, A/B/C boundary and
+seven traps (including the ~12.6 h observed span vs the filename's 24 h, and the non-overlapping
+event-summary capture window) are in
+[`dataset/overnight-healthcheck-samples.md`](dataset/overnight-healthcheck-samples.md).
+CC BY 4.0, append-only.
+
 ## Quick facts (with the raw logs to back them up)
 
 - **~12 W idle at the wall** with nginx + PostgreSQL 17 + Redis 8 + Jellyfin all running (`power/`).
