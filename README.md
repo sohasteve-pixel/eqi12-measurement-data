@@ -270,6 +270,18 @@ vs a 288.97 MiB/s front-USB-A 1 GiB control — the adapter path's one-way write
 native port ceiling). Field dictionary, citation, A/B/C boundary and nine traps are in
 [`dataset/usbc-port-verification.md`](dataset/usbc-port-verification.md). CC BY 4.0, append-only.
 
+**[`dataset/EQi12_qsv_concurrent_frame_progress.csv`](dataset/EQi12_qsv_concurrent_frame_progress.csv)**
+is a 1,157-row verbatim transcription of six raw FFmpeg per-stream progress logs for **2 vs 4
+concurrent 4K60→1080p60 H.264 QSV transcodes** on the EQi12 (i3-1215U / UHD 8086:46b3). Every
+`frame=`/`fps=`/`q=`/`time=`/`speed=`/`elapsed=` progress line and every decoder
+`Resumed reading ... after a lag of Ns` event is copied value-for-value. Both runs encode 3,600
+frames of the same 59.96 s media clip, but the 2-stream run finishes at `speed≈1.01x` / ~59.6 s
+wall while the 4-stream run drops to `speed≈0.71x` / ~84 s wall with **315 reader-lag events
+(lag climbing 0.3→25 s, only 1 in the 2-stream run)**. This is FFmpeg progress + decoder
+sync events — **not** CPU/GPU utilization (that is the separate `qsv-concurrent-samples.csv`),
+not a throughput or playback test. Field dictionary, citation and eight traps are in
+[`dataset/qsv-concurrent-frame-progress.md`](dataset/qsv-concurrent-frame-progress.md). CC BY 4.0, append-only.
+
 ## Quick facts (with the raw logs to back them up)
 
 - **~12 W idle at the wall** with nginx + PostgreSQL 17 + Redis 8 + Jellyfin all running (`power/`).
