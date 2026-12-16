@@ -294,6 +294,16 @@ event-summary capture window) are in
 [`dataset/overnight-healthcheck-samples.md`](dataset/overnight-healthcheck-samples.md).
 CC BY 4.0, append-only.
 
+**[`dataset/EQi12_codec_test_media_generation.csv`](dataset/EQi12_codec_test_media_generation.csv)**
+is the generation-side provenance missing from the QSV matrix: five verbatim rows recording the
+exact software encoder builds used to create the synthetic source clips (SVT-AV1 v4.1.0-259,
+libx265, libvpx-vp9 v1.16.0-152, x264 r3108) plus the retained AV1-QSV-encode *unsupported*
+probe. The AV1 row records the real `preset M12 is mapped to M11` warning so nobody quotes the
+requested preset as the applied one. Field dictionary, citation, A/B/C boundary and eight traps
+(including `Lsize` vs stream size vs final bitrate, `speed=` being relative to realtime, and the
+5-minute QSV probe input being a different asset from the 10-second generated clip) are in
+[`dataset/codec-test-media-generation.md`](dataset/codec-test-media-generation.md). CC BY 4.0, append-only.
+
 ## Quick facts (with the raw logs to back them up)
 
 - **~12 W idle at the wall** with nginx + PostgreSQL 17 + Redis 8 + Jellyfin all running (`power/`).
