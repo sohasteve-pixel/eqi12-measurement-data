@@ -139,6 +139,15 @@ dictionary, citation, A/B/C boundary and seven known traps are in
 [`dataset/codec-qsv-matrix-with-sources.md`](dataset/codec-qsv-matrix-with-sources.md).
 CC BY 4.0, append-only.
 
+**[`dataset/EQi12_codec_singlepass_frame_progress.csv`](dataset/EQi12_codec_singlepass_frame_progress.csv)**
+captures the per-frame `frame=`/`speed=` ticks and `bench:` CPU/RSS lines from the six
+individual single-pass QSV logs (AV1 / H.264 / HEVC Main10 / VP9 decode, HEVC encode,
+H.264→H.264 transcode), 54 rows × 20 columns with a verbatim `raw_line` for every record.
+It shows the ramp to each matrix final (e.g. encode 0.827x → 1.52x) that the result-only
+matrix cannot. Field dictionary, citation, A/B/C boundary and eight traps are in
+[`dataset/codec-singlepass-frame-progress.md`](dataset/codec-singlepass-frame-progress.md).
+CC BY 4.0, append-only.
+
 **[`dataset/EQi12_memory_diagnostic_events.csv`](dataset/EQi12_memory_diagnostic_events.csv)**
 is the verbatim, one-row-per-field transcription of one unattended Windows Memory
 Diagnostic run on the tested EQi12 (2026-07-13, 16 GB): event 1101's full XML
