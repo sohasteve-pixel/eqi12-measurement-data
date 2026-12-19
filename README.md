@@ -313,6 +313,16 @@ requested preset as the applied one. Field dictionary, citation, A/B/C boundary 
 5-minute QSV probe input being a different asset from the 10-second generated clip) are in
 [`dataset/codec-test-media-generation.md`](dataset/codec-test-media-generation.md). CC BY 4.0, append-only.
 
+**[`dataset/EQi12_lowoverhead_session_summary.csv`](dataset/EQi12_lowoverhead_session_summary.csv)**
+is the session-level layer missing from the background-state samples: the verbatim CPU/RAM
+average/min/max, the four Docker containers' `stats` lines before and after the 2026-07-13 sample
+window, their health/uptime and published ports, and the run's own "not a clean-boot idle" caveat.
+It is the same session as `EQi12_idle_background_samples.csv` seen at summary granularity — never
+average the two together. Field dictionary, citation, A/B/C boundary and eight traps (including
+"low overhead" meaning the observation method, not low power; the `7.638GiB` WSL2 VM ceiling; and
+Jellyfin's 11-hour vs the others' 35-minute uptime at capture) are in
+[`dataset/lowoverhead-session-summary.md`](dataset/lowoverhead-session-summary.md). CC BY 4.0, append-only.
+
 ## Quick facts (with the raw logs to back them up)
 
 - **~12 W idle at the wall** with nginx + PostgreSQL 17 + Redis 8 + Jellyfin all running (`power/`).
