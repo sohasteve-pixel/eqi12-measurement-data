@@ -323,6 +323,16 @@ average the two together. Field dictionary, citation, A/B/C boundary and eight t
 Jellyfin's 11-hour vs the others' 35-minute uptime at capture) are in
 [`dataset/lowoverhead-session-summary.md`](dataset/lowoverhead-session-summary.md). CC BY 4.0, append-only.
 
+**[`dataset/EQi12_storage_device_baseline.csv`](dataset/EQi12_storage_device_baseline.csv)**
+is the device-identity and run-context layer behind the site's "512 GB SN540" and "one slow USB
+port" statements: 30 verbatim rows from four previously-unreferenced logs — the internal SN540
+pre-test (`Get-PhysicalDisk` + C: volume fields), two disk-inventory tables (`Get-Disk` and
+`Get-PhysicalDisk`), the idle run's header/WinSAT status/CPU-RAM min-avg-max, and the four
+post-sample container ports. It is provenance, not a benchmark. Field dictionary, citation, A/B/C
+boundary and eight traps (including decimal-512 GB vs binary-476.94 GiB, physical vs volume `Size`,
+WinSAT `NOT_RUN_NONADMIN`, and the loopback-vs-all-interfaces port scopes) are in
+[`dataset/storage-device-baseline.md`](dataset/storage-device-baseline.md). CC BY 4.0, append-only.
+
 ## Quick facts (with the raw logs to back them up)
 
 - **~12 W idle at the wall** with nginx + PostgreSQL 17 + Redis 8 + Jellyfin all running (`power/`).
