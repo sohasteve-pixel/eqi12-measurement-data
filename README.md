@@ -333,6 +333,17 @@ boundary and eight traps (including decimal-512 GB vs binary-476.94 GiB, physica
 WinSAT `NOT_RUN_NONADMIN`, and the loopback-vs-all-interfaces port scopes) are in
 [`dataset/storage-device-baseline.md`](dataset/storage-device-baseline.md). CC BY 4.0, append-only.
 
+**[`dataset/EQi12_jellyfin_hls_service_chain.csv`](dataset/EQi12_jellyfin_hls_service_chain.csv)**
+is the serving-side layer missing from the encoder datasets: 30 verbatim fields from a real
+Jellyfin 10.11.11 HLS request on 2026-07-11 — loopback-only `127.0.0.1:18096`, a 4K60→1080p
+8 Mbps HLS TS profile, master playlist HTTP 200, four segments with the first at 823,628
+bytes / 3.77 s, and a container snapshot of CPU 247.34% and 232.3 MiB / 7.638 GiB. The
+`BANDWIDTH=8000000` playlist tag is a declared target, not measured throughput; 247.34% is
+multicore, not one core; 7.638 GiB is the WSL2 VM ceiling, not the host's 16 GB. The source
+explicitly states no `/dev/dri` was mapped, so no Quick Sync result may be claimed. Field
+dictionary, citation, A/B/C boundary and eight traps are in
+[`dataset/jellyfin-hls-service-chain.md`](dataset/jellyfin-hls-service-chain.md). CC BY 4.0, append-only.
+
 ## Quick facts (with the raw logs to back them up)
 
 - **~12 W idle at the wall** with nginx + PostgreSQL 17 + Redis 8 + Jellyfin all running (`power/`).
