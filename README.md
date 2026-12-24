@@ -344,6 +344,15 @@ explicitly states no `/dev/dri` was mapped, so no Quick Sync result may be claim
 dictionary, citation, A/B/C boundary and eight traps are in
 [`dataset/jellyfin-hls-service-chain.md`](dataset/jellyfin-hls-service-chain.md). CC BY 4.0, append-only.
 
+**[`dataset/EQi12_usb_port2_4gib_run.csv`](dataset/EQi12_usb_port2_4gib_run.csv)**
+is the 4 GiB provenance layer for the rear-left-2 USB-A connector: one verbatim row from
+`storage/EQi12_USB_SSD_Port2_4GiB_Result.txt` with a 295.03 MiB/s write, a 1431.96 MiB/s
+readback over 2.86 s, and matching full-file SHA256 on both ends (`41140A09...`). The
+readback rate is a small-payload cached path, not sustained external-SSD throughput, and the
+row is a different payload and hash from the 50 GiB `PORT50-R2` run — never average across
+groups. Field dictionary, citation, A/B/C boundary and eight traps are in
+[`dataset/usb-port2-4gib-run.md`](dataset/usb-port2-4gib-run.md). CC BY 4.0, append-only.
+
 ## Quick facts (with the raw logs to back them up)
 
 - **~12 W idle at the wall** with nginx + PostgreSQL 17 + Redis 8 + Jellyfin all running (`power/`).
