@@ -353,6 +353,17 @@ row is a different payload and hash from the 50 GiB `PORT50-R2` run — never av
 groups. Field dictionary, citation, A/B/C boundary and eight traps are in
 [`dataset/usb-port2-4gib-run.md`](dataset/usb-port2-4gib-run.md). CC BY 4.0, append-only.
 
+**[`dataset/EQi12_long_stability_docker_log_audit.csv`](dataset/EQi12_long_stability_docker_log_audit.csv)**
+is the log-layer view of the ~12.57-hour Docker soak: 6,830 non-empty lines, exact HTTP probe
+aggregates (6,684 × `GET / HTTP/1.1 200 896`, of which 6,525 are `Wget` probes from
+127.0.0.1 and 159 PowerShell probes from 172.18.0.1), all four warning/suspicious-string
+lines verbatim with physical line numbers, and eleven startup milestones. Three genuine
+configuration warnings (PostgreSQL locales, `trust` auth, Redis no-auth/no-network-restriction)
+sit beside an all-green watchdog transcript; `bf-error-rate` is a RedisBloom parameter, not an
+error, and the nginx notice reports `Linux 6.18.33.2-microsoft-standard-WSL2`. Field dictionary,
+citation, A/B/C boundary and eight traps are in
+[`dataset/long-stability-docker-log-audit.md`](dataset/long-stability-docker-log-audit.md). CC BY 4.0, append-only.
+
 ## Quick facts (with the raw logs to back them up)
 
 - **~12 W idle at the wall** with nginx + PostgreSQL 17 + Redis 8 + Jellyfin all running (`power/`).
