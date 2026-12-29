@@ -364,6 +364,15 @@ error, and the nginx notice reports `Linux 6.18.33.2-microsoft-standard-WSL2`. F
 citation, A/B/C boundary and eight traps are in
 [`dataset/long-stability-docker-log-audit.md`](dataset/long-stability-docker-log-audit.md). CC BY 4.0, append-only.
 
+**[`dataset/EQi12_docker_run_context_provenance.csv`](dataset/EQi12_docker_run_context_provenance.csv)**
+is the provenance layer behind the Docker web-stack benchmark and Jellyfin runs: 22 verbatim rows
+covering the pinned Jellyfin image digest (`sha256:aefb67e6…`), the 8-hour pre-benchmark container
+baseline (images, health states and port scopes), the exact `-07:00` START/END timestamps, the
+18-hour final soak container state, the two psql recovery responses, and four empty/initialization
+run boundaries. Field dictionary, BibTeX, A/B/C boundary and eight traps (mutable tags vs digest,
+`-07:00` offset, 8h vs 18h being different events, truncated `COMMAND`) are in
+[`dataset/docker-run-context-provenance.md`](dataset/docker-run-context-provenance.md). CC BY 4.0, append-only.
+
 ## Quick facts (with the raw logs to back them up)
 
 - **~12 W idle at the wall** with nginx + PostgreSQL 17 + Redis 8 + Jellyfin all running (`power/`).
