@@ -373,6 +373,17 @@ run boundaries. Field dictionary, BibTeX, A/B/C boundary and eight traps (mutabl
 `-07:00` offset, 8h vs 18h being different events, truncated `COMMAND`) are in
 [`dataset/docker-run-context-provenance.md`](dataset/docker-run-context-provenance.md). CC BY 4.0, append-only.
 
+**[`dataset/EQi12_jellyfin_native_config_snapshots.csv`](dataset/EQi12_jellyfin_native_config_snapshots.csv)**
+is the configuration-provenance layer for native Windows Jellyfin 10.11.11 QSV enablement: 59
+verbatim rows covering the exact before/after delta across 43 encoding keys (only
+`HardwareAccelerationType` `none`→`qsv` and `HardwareDecodingCodecs` `["h264","vc1"]`→six codecs
+changed), unchanged context such as `QsvDevice: ""` and the Linux-oriented `VaapiDevice`, library
+and 4K60 test-item API fields, two loopback active sessions, and a clearly separated Docker
+`/System/Info/Public` snapshot from a different server id. This is config and API provenance,
+not a benchmark: enabled codecs are not decode results, and the two server ids must not be
+merged. Field dictionary, BibTeX, A/B/C boundary and eight traps are in
+[`dataset/jellyfin-native-config-snapshots.md`](dataset/jellyfin-native-config-snapshots.md). CC BY 4.0, append-only.
+
 ## Quick facts (with the raw logs to back them up)
 
 - **~12 W idle at the wall** with nginx + PostgreSQL 17 + Redis 8 + Jellyfin all running (`power/`).
