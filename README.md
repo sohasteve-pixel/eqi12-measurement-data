@@ -384,6 +384,15 @@ not a benchmark: enabled codecs are not decode results, and the two server ids m
 merged. Field dictionary, BibTeX, A/B/C boundary and eight traps are in
 [`dataset/jellyfin-native-config-snapshots.md`](dataset/jellyfin-native-config-snapshots.md). CC BY 4.0, append-only.
 
+**[`dataset/EQi12_docker_inspect_container_config.csv`](dataset/EQi12_docker_inspect_container_config.csv)**
+is the container runtime configuration layer behind the Docker web-stack benchmark and recovery drill: 202
+verbatim rows covering three containers (`nginx:alpine`, `postgres:17-alpine`, `redis:8-alpine`) with pinned
+image digests, port publishing scopes (only nginx 18080 published; 5432/6379 container-network-only),
+health-check definitions and their last five log entries per container, Compose labels and environment
+variables. One test-only password is deliberately redacted; this is config provenance, not a benchmark.
+Field dictionary, BibTeX, A/B/C boundary and eight traps are in
+[`dataset/docker-inspect-container-config.md`](dataset/docker-inspect-container-config.md). CC BY 4.0, append-only.
+
 ## Quick facts (with the raw logs to back them up)
 
 - **~12 W idle at the wall** with nginx + PostgreSQL 17 + Redis 8 + Jellyfin all running (`power/`).
