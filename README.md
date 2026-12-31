@@ -393,6 +393,15 @@ variables. One test-only password is deliberately redacted; this is config prove
 Field dictionary, BibTeX, A/B/C boundary and eight traps are in
 [`dataset/docker-inspect-container-config.md`](dataset/docker-inspect-container-config.md). CC BY 4.0, append-only.
 
+**[`dataset/EQi12_qsv_60s_ffmpeg_progress.csv`](dataset/EQi12_qsv_60s_ffmpeg_progress.csv)**
+is the FFmpeg progress and output-metadata layer of the same 60-second QSV 4K60→1080p60
+transcode: 43 verbatim rows covering `Start:`/`End:`, the finished file's ffprobe stream/format
+fields, the `h264_mp4toannexb` bitstream-filter notice, 28 `frame=` progress tail lines
+(`frame= 2782` → `3600`, `speed=1.01x`) and the muxing-overhead line. The tail is not the
+whole run and the blank `ProcessExitCode` stays missing metadata, not zero. Field dictionary,
+citation, A/B/C boundary and eight traps are in
+[`dataset/qsv-60s-ffmpeg-progress.md`](dataset/qsv-60s-ffmpeg-progress.md). CC BY 4.0, append-only.
+
 ## Quick facts (with the raw logs to back them up)
 
 - **~12 W idle at the wall** with nginx + PostgreSQL 17 + Redis 8 + Jellyfin all running (`power/`).
