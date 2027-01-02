@@ -402,6 +402,16 @@ whole run and the blank `ProcessExitCode` stays missing metadata, not zero. Fiel
 citation, A/B/C boundary and eight traps are in
 [`dataset/qsv-60s-ffmpeg-progress.md`](dataset/qsv-60s-ffmpeg-progress.md). CC BY 4.0, append-only.
 
+**[`dataset/EQi12_s3_wol_windows_event_log.csv`](dataset/EQi12_s3_wol_windows_event_log.csv)**
+is the verbatim Windows event-log layer behind the five-cycle S3 Wake-on-LAN test: 21 event
+blocks × 18 columns covering all `Kernel-Power` 42/107 sleep/resume pairs, six `Kernel-General`
+hardware-clock `Time Delta` values (4389, 56525, 25444, 20449, 20356, 282430 ms) and the five
+`Power-Troubleshooter` wake sources — four `Device -Realtek PCIe GbE Family Controller`, one
+`Power Button` (cycle 5), with physical line pointers into the original export. It complements
+the cycle-level `EQi12_wol_power_state_cycles.csv` rather than duplicating it. Field dictionary,
+citation, A/B/C boundary and eight traps are in
+[`dataset/s3-wol-windows-event-log.md`](dataset/s3-wol-windows-event-log.md). CC BY 4.0, append-only.
+
 ## Quick facts (with the raw logs to back them up)
 
 - **~12 W idle at the wall** with nginx + PostgreSQL 17 + Redis 8 + Jellyfin all running (`power/`).
